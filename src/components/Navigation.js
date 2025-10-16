@@ -4,9 +4,9 @@ import { Link } from 'react-router-dom';
 const Navigation = () => {
   return (
     <nav>
-      <div>
+      <div style={{ textAlign: 'center' }}>
         <h2>EduSite</h2>
-        <ul>
+        <ul style={{ listStyle: 'none', padding: 0, display: 'flex', justifyContent: 'center', gap: '20px' }}>
           <li>
             <Link to="/">Home</Link>
           </li>
