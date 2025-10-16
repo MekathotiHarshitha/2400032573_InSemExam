@@ -3,10 +3,17 @@ import { Link } from 'react-router-dom';
 
 const Navigation = () => {
   return (
-    <nav>
-      <div style={{ textAlign: 'center' }}>
-        <h2>EduSite</h2>
-        <ul style={{ listStyle: 'none', padding: 0, display: 'flex', justifyContent: 'center', gap: '20px' }}>
+    <nav style={{ textAlign: 'center', padding: '20px' }}>
+      <h2>EduSite</h2>
+      <div>
+        <ul style={{ 
+          listStyle: 'none', 
+          padding: 0, 
+          display: 'flex', 
+          justifyContent: 'center', 
+          gap: '20px',
+          margin: '20px 0'
+        }}>
           <li>
             <Link to="/">Home</Link>
           </li>
